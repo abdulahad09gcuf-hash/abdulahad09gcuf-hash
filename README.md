@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=650&lines=Mobile+Developer+%7C+Flutter+%26+Java;Founder+of+Undek+%7C+Android+%2B+Web+%2B+FastAPI;ML+Engineer+%7C+Bioinformatics+Graduate;Shipping+End-to-End+AI+Products" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=650&lines=Mobile+Developer+%7C+Flutter+%26+Java;Android+%2B+Web+%2B+FastAPI+Backends;ML+Engineer+%7C+Bioinformatics+Graduate;Shipping+End-to-End+AI+Products" alt="Typing SVG" />
   </a>
 </p>
 
@@ -16,7 +16,7 @@
 
 - 🎓 BSc Bioinformatics, GC University Faisalabad (GCUF), graduated 2026
 - 📱 **Mobile developer**: Android apps in **Java** and cross-platform apps in **Flutter/Dart**
-- 🚀 Founder-builder of **[Undek](https://app.undek.com)**, a live learning and AI platform with Android and web clients
+- 🚀 Built the Android app, web app, and FastAPI backend for **[Undek](https://app.undek.com)**, a live learning and AI platform
 - 🧠 ML Engineering Intern @ FlyRank AI (Jul–Sep 2026)
 - 📊 Data Scientist @ Urban Unit Lahore, Punjab Government (2025)
 - 🏥 Interests: medical AI, computer vision, RAG, and data-driven apps
@@ -32,7 +32,7 @@
 <td width="50%">
 
 **🎓 Undek: Learning & AI Platform** ([live](https://app.undek.com))
-Android (Java) app, Flutter web app, and FastAPI backend (JWT, role-based access). 19 AI study tools using Gemini with Groq fallback. Deployed on a Hetzner VPS with Docker, Nginx, and HTTPS.
+Built the Android (Java) app, Flutter web app, and FastAPI backend (JWT, role-based access). 19 AI study tools using Gemini with Groq fallback. Deployed on a Hetzner VPS with Docker, Nginx, and HTTPS.
 
 </td>
 <td width="50%">
